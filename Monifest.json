@@ -1,0 +1,17 @@
+{
+  "name": "Dark Neo Calculator",
+  "short_name": "NeoCalc",
+  "description": "Premium Neomorphic Calculator with Purple Accents",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#1a1a1e",
+  "theme_color": "#a855f7",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
